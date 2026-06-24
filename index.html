@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="destyle.css">
+  <link rel="stylesheet" href="aiaki.css">
+  <title>愛は諦めない</title>
+</head>
+
+<body>
+
+  <div id="loading">
+    <!-- ここにキャラ画像やアニメーションGIF -->
+    <img src="chara.png" alt="メンチぐるぐる">
+  </div>
+
+  <div class="container">
+    <nav>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="#">STORY</a></li>
+        <li><a href="chara.html">CHARA</a></li>
+        <li><a href="#">GALLERY</a></li>
+        <li><a href="#">ABOUT</a></li>
+        <li><a href="#">BLOG</a></li>
+      </ul>
+    </nav>
+
+  <div class="ticker-wrap">
+    <span class="ticker"> ♡ 愛は諦めない ♡ ♡ AI will never give ♡ </span>
+  </div>
+
+<div class="chara-scene">
+  <img src="default.png" alt="4人のイラスト" class="base-img">
+  <div class="chara-zone" id="zone-menchi">
+    <img src="hover-1.png" alt="メンチ差分" class="hover-img">
+  </div>
+  <div class="chara-zone" id="zone-rindo">
+    <img src="hover-2.png" alt="リンドー差分" class="hover-img">
+  </div>
+  <div class="chara-zone" id="zone-ran">
+    <img src="hover-3.png" alt="ラン差分" class="hover-img">
+  </div>
+  <div class="chara-zone" id="zone-lyra">
+    <img src="hover-4.png" alt="ライラ差分" class="hover-img">
+  </div>
+</div>
+
+    <div class="cards">
+      <div class="card">カード1</div>
+      <div class="card">カード2</div>
+      <div class="card">カード3</div>
+    </div>
+  </div>
+
+  <a href="https://リンク先" target="_blank">
+    <img src="banner.gif" width="88" height="31" alt="愛は諦めない">
+  </a>
+
+  <script>
+    window.addEventListener('load', () => {
+    const loading = document.getElementById('loading');
+    loading.style.opacity = '0';
+    setTimeout(() => loading.style.display = 'none', 1000);
+    });
+  </script>
+
+    <footer>
+        <p>2026 © <a href="mailto:sample@tou-xxxx">TOU-WEB</a></p>
+    </footer>
+
+</body>
+</html>

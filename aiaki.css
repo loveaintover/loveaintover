@@ -1,0 +1,110 @@
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Helvetica Neue", "Helvetica", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Arial", "Yu Gothic", "Meiryo", sans-serif;
+      cursor: url('images/cursor.png') , auto;
+    }
+    a, button {
+      cursor: url('images/cursor.png'), pointer;
+      /* リンクの上だけ別のカーソルにもできる 32x32 64x64 透過png */
+    }
+
+    #loading {
+      position: fixed;
+      inset: 0;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 1s;
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s, transform 0.6s;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .ticker-wrap {
+      overflow: hidden;
+      width: 300px;
+      margin: 0 auto;
+    }
+    .ticker {
+      display: inline-block;
+      white-space: nowrap;
+      animation: ticker 10s linear infinite;
+      color: rgb(61, 184, 254);
+    }
+    @keyframes ticker {
+      0%   { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      padding: 20px 0;
+    }
+
+    .chara-scene {
+      position: relative;
+      display: inline-block; /* 画像サイズに合わせて縮む */
+    }
+    .base-img { display: block; }
+    .chara-zone {
+      position: absolute;
+      background: rgba(255, 0, 0, 0.3); /* 調整中だけ表示・完成したら消す */
+    }
+    .hover-img {
+      display: none;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%; /* base-imgと同じサイズになる */
+    }
+    .chara-zone:hover .hover-img {
+      display: block;
+    }
+    /* ↓ キャラの位置に合わせて調整する部分 */
+    #zone-menchi { top: 50px;  left: 20px;  width: 100px; height: 200px; }
+    #zone-rindo  { top: 50px;  left: 130px; width: 100px; height: 200px; }
+    #zone-ran    { top: 50px;  left: 250px; width: 100px; height: 200px; }
+    #zone-lyra  { top: 50px;  left: 370px; width: 100px; height: 200px; }
+
+    nav ul {
+      list-style: none;
+      margin: 0 auto;
+      padding: 0;
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 15px;
+      justify-content: center;
+    }
+    nav a {
+      display: inline-block;
+      transition: transform 0.2s, font-size 0.2s;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    nav a:hover {
+      transform: scale(1.2);
+     /* または font-size: 1.3em; */
+    }
+
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-thumb {
+      background: #ffb7c5; /* 好きな色に */
+      border-radius: 4px;
+    }
